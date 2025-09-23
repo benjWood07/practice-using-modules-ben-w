@@ -1,0 +1,23 @@
+{
+  "name": "modules_and_package_manage",
+  "version": "1.0.0",
+  "description": "My simple CLI weather app demonstrating Node.js dependency management",
+  "main": "index.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "weather",
+    "cli",
+    "node",
+    "yargs",
+    "chalk"
+  ],
+  "author": "b.dub",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "yargs": "^17.7.2"
+  }
+}
